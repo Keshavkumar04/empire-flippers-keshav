@@ -1,0 +1,4 @@
+sync_listings:
+  cron: "0 0 * * *"
+  class: SyncListingsJob
+  description: "Syncs Empire Flippers listings and creates HubSpot deals daily at midnight"
